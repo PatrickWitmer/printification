@@ -1,0 +1,5 @@
+Pillow
+watchdog
+tqdm
+reportlab
+python-dotenv
